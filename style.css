@@ -1,0 +1,30 @@
+/* GLOBAL BACKGROUND (applies to all pages) */
+html {
+  background-image: url("/DINGLASAN-MIDTERM/assets/images/bub.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  min-height: 100%;
+}
+
+/* dark overlay */
+html::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25);
+  pointer-events: none;
+  z-index: 0;
+}
+
+
+body {
+  background: transparent;
+  min-height: 100vh;
+}
+
+
+.box {
+  position: relative;
+  z-index: 1;
+}
